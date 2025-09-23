@@ -10,13 +10,15 @@ using namespace std;
 class CentralMonitoramento{
 
 private:
-    Sensor* _sensores[10];
+    Sensor _sensores[10];
     int _numSensores;
 
 public:
     CentralMonitoramento();
-    void adicionarSensor(Sensor* sensor);
-    int adicionarDadoAoSensor(string nome, DadoSensor* dado);
+    void adicionarSensor(Sensor sensor);
+    void listarSensoresEDados();
+    int adicionarDadoAoSensor(string nome, DadoSensor dado);
+    void listarMediasMoveis();
 };
 
 #endif // CENTRAL_MONITORAMENTO_H

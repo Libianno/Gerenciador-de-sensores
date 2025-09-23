@@ -13,7 +13,10 @@ private:
     float _valor;
     
 public:
+    DadoSensor();
     DadoSensor(string nome_dado, float valor);
+    string getNomeDado();
+    float getValor();
 };
 
 #endif // DADO_SENSOR
