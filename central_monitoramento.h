@@ -2,16 +2,15 @@
 #define CENTRAL_MONITORAMENTO_H
 
 #include <string>
+#include <vector>
 
 #include "sensor.h"
 
 using namespace std;
 
-class CentralMonitoramento{
-
+class CentralMonitoramento {
 private:
-    Sensor _sensores[10];
-    int _numSensores;
+    vector<Sensor> _sensores;
 
 public:
     CentralMonitoramento();

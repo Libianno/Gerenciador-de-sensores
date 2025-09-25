@@ -2,21 +2,19 @@
 #define SENSOR_H
 
 #include <string>
+#include <vector>
 
 #include "dado_sensor.h"
 
 using namespace std;
 
-class Sensor
-{
+class Sensor {
 private:
-    DadoSensor _dados[20];
+    vector<DadoSensor> _dados;
     std::string _nome_sensor;
-    int _numDados;
 
 
 public:
-    Sensor();
     Sensor(string nome_sensor);
     string getNomeSensor();
     void adicionarDado(DadoSensor dado);

@@ -1,18 +1,15 @@
 #include "central_monitoramento.h"
 
-CentralMonitoramento::CentralMonitoramento(){
-    _numSensores = 0;
-}
+CentralMonitoramento::CentralMonitoramento() {}
 
 void CentralMonitoramento::adicionarSensor(Sensor sensor){
-    _sensores[_numSensores] = sensor;
-    _numSensores++;
+    _sensores.push_back(sensor);
 }
 
 void CentralMonitoramento::listarSensoresEDados(){
     cout << "Sensores cadastrados: " << endl;
-    for (int i = 0; i < _numSensores; i++) {
-        cout << "Sensor " << i + 1 << " - " << 
+    for (size_t i = 0; i < _sensores.size(); i++) {
+        cout << "Sensor " << i + 1 << " - " <<
         _sensores[i].getNomeSensor() << endl;
         _sensores[i].listarDados();
         cout << endl;
@@ -21,7 +18,7 @@ void CentralMonitoramento::listarSensoresEDados(){
 }
 
 int CentralMonitoramento::adicionarDadoAoSensor(string nome, DadoSensor dado) {
-    for (int i = 0; i < _numSensores; i++) {
+    for (size_t i = 0; i < _sensores.size(); i++) {
         if (_sensores[i].getNomeSensor() == nome) {
             _sensores[i].adicionarDado(dado);
             return 1;
@@ -32,7 +29,7 @@ int CentralMonitoramento::adicionarDadoAoSensor(string nome, DadoSensor dado) {
 
 void CentralMonitoramento::listarMediasMoveis(){
     cout << "Médias móveis dos sensores: " << endl;
-    for (int i = 0; i < _numSensores; i++) {
+    for (size_t i = 0; i < _sensores.size(); i++) {
         _sensores[i].listarMediaMovel();
         cout << endl;
     }
