@@ -14,10 +14,13 @@ private:
 
 public:
     CentralMonitoramento();
-    void adicionarSensor(Sensor sensor);
+    void adicionarSensor(const Sensor& sensor);
     void listarSensoresEDados();
     int adicionarDadoAoSensor(string nome, DadoSensor dado);
     void listarMediasMoveis();
+    void ordenaSensores();
+    void listarAnomalias();
+    vector<float> estimarProximaMedida(string nome);
 };
 
 #endif // CENTRAL_MONITORAMENTO_H

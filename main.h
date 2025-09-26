@@ -5,8 +5,10 @@
 
 void adicionar_sensor(CentralMonitoramento*);
 void adicionar_dado(CentralMonitoramento*);
-void listarMediasMoveis(CentralMonitoramento*);
 void precarregar_dados(CentralMonitoramento*);
+void listarMediasMoveis(CentralMonitoramento*);
+void listarSensoresOrdenados(CentralMonitoramento*);
+void estimarProximaMedida(CentralMonitoramento*);
 
 int main();
 
