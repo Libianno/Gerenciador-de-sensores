@@ -66,8 +66,6 @@ void estimarProximaMedida(CentralMonitoramento* central){
     cout << "A amostra é: " << amostras[2] << endl;
 };
 
-
-
 void precarregar_dados(CentralMonitoramento* central){
     Sensor sensor1 ("Sensor 1");
     Sensor sensor2 ("Sensor 2");

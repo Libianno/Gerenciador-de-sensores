@@ -47,8 +47,8 @@ void Sensor::listarMediasMoveis()
 bool Sensor::verificaVariacaoAnormal()
 {
     if (abs((_medias_moveis.at(_medias_moveis.size() - 2) - 
-    _medias_moveis.at(_medias_moveis.size() - 1)) / 
-    _medias_moveis.at(_medias_moveis.size() - 2)) > 0.1) {
+             _medias_moveis.at(_medias_moveis.size() - 1)) / 
+             _medias_moveis.at(_medias_moveis.size() - 2)) > 0.1) {
         return true;
     }
     return false;
